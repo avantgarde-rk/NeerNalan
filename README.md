@@ -1,7 +1,7 @@
 # NeerNalan 2.0 - Client-Side AI Water Monitoring
 
 ## Overview
-NeerNalan 2.0 is a "Hackathon-Winning" grade web portal for SDG Goal 6 (Clean Water and Sanitation). It features a fully autonomous frontend simulation of AI analysis, geospatial clustering, and municipal workflows.
+NeerNalan 2.0 is a web portal for SDG Goal 6 (Clean Water and Sanitation). It features a fully autonomous frontend simulation of AI analysis, geospatial clustering, and municipal workflows.
 
 **🏆 Key Features:**
 1. **Client-Side AI Simulation:** Instant turbidity checks and verify safety scores.
